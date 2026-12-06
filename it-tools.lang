@@ -1,181 +1,181 @@
 [zh-cn]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "面向开发者的在线工具集合，纯前端运行，无需账号与数据目录。"
-release_note = "2024.10.22-1：TOS Docker 正式版。"
+release_note = "2024.10.22-2：TOS Docker 正式版。"
 important = "GPL-3.0，源码：https://github.com/CorentinTh/it-tools。 纯静态工具集，无默认账号，不保存数据。"
 
 [zh-hk]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "面向开发者的在线工具集合，纯前端运行，无需账号与数据目录。"
-release_note = "2024.10.22-1：TOS Docker 正式版。"
+release_note = "2024.10.22-2：TOS Docker 正式版。"
 important = "GPL-3.0，源码：https://github.com/CorentinTh/it-tools。 纯静态工具集，无默认账号，不保存数据。"
 
 [en-us]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [ko-kr]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [ja-jp]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [de-de]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [fr-fr]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [it-it]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [es-es]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [hu-hu]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [pl-pl]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [tr-tr]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [ru-ru]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [pt-pt]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [cs-cz]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [da-dk]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [nl-nl]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [nb-no]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [sv-se]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [el-gr]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [ro-ro]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [th-th]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [vi-vn]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [id-id]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [ar-sa]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
 
 [he-il]
 name = "IT-Tools"
-auth = "明日晴"
+auth = "Lesmor"
 descript = "Handy online tools for developers, running entirely in the browser."
-release_note = "2024.10.22-1: TOS Docker release."
+release_note = "2024.10.22-2: TOS Docker release."
 important = "GPL-3.0 source: https://github.com/CorentinTh/it-tools. Static tool collection; no default account and no server-side data."
