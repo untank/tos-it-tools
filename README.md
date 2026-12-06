@@ -51,9 +51,9 @@ local functional validation, extract the package and run `docker compose up -d`.
 
 ## Validation
 
-- x86_64: validated on TOS 7.1.0498-beta / App Center 1.1.0012 at the lab NAS
-  with the final package SHA-256; container healthy, web UI returns HTTP 200,
-  process runs as UID 1000.
+- x86_64: validated on TOS 7.1.0498-beta / App Center 1.1.0012 with the final
+  package SHA-256; container healthy, web UI returns HTTP 200, process runs as
+  UID 1000.
 - aarch64: build and static validation only; no ARM hardware was available.
 
 ## Notes
