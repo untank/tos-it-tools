@@ -1,7 +1,7 @@
 # IT-Tools for TOS 7 · Docker application
 
 TOS 7 Docker application package for [IT-Tools](https://github.com/CorentinTh/it-tools)
-(package version `2024.10.22-2`). App Center installs it through DockerEngine and
+(package version `2024.10.22-3`). App Center installs it through DockerEngine and
 runs the upstream `corentinth/it-tools:2024.10.22-7ca5933` image.
 
 ## Package
